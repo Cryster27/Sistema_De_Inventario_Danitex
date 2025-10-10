@@ -10,3 +10,6 @@ Falta considerar añadir 2 archivos de vistas, para tareas adicionales
 
 Falta ver el rendimiento del los componentes de la pc donde se mandará, de ser bajo cambiar todo el proyecto por un lenguaje mas optimizado, en lugar de interprete, que sea un compilador como C#
 
+Rutas de pip
+pip install pygame pdfplumber reportlab matplotlib customtkinter pillow mysql-connector-python
+
