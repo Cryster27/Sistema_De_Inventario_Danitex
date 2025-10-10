@@ -1,0 +1,12 @@
+Falta configurar la salida del sistema_ventas.py, para que redirija correctamente la salida de su ruta del pdf, porque cambie de una carpeta de boletas a modificar en 3 carpetas para que se actualice por fecha
+
+Falta añadir, usuario admin, evaluar si es necesario
+
+Falta evaluar si se queda con MySQL o SQLite
+
+Falta ordenar los archivos multimedia y renombrarlos
+
+Falta considerar añadir 2 archivos de vistas, para tareas adicionales
+
+Falta ver el rendimiento del los componentes de la pc donde se mandará, de ser bajo cambiar todo el proyecto por un lenguaje mas optimizado, en lugar de interprete, que sea un compilador como C#
+
